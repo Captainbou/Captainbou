@@ -16,6 +16,6 @@ I designed the interface and user experience for a medical appointment app and b
 
 ### Beyond application code
 
-With **Born2beroot**, I configured a Linux virtual machine, managed user privileges and set up SSH and firewall rules. I also build browser games in Unity and C#.
+With **Born2beroot**, I configured a Linux virtual machine, managed user privileges and set up SSH and firewall rules. I also build browser games with Unity and C#.
 
 [LinkedIn](https://www.linkedin.com/in/zakariabouchrai/) · [Play my games on itch.io](https://zakariabouchrai.itch.io/)
