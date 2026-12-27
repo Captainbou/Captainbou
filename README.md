@@ -9,7 +9,7 @@ I'm a software engineer studying at **1337 (42 Network)** in Morocco. I build we
 
 ### Web
 
-**Medilink** is a medical appointment app built by a team of five. I designed the interface and built the booking system with React, TypeScript and NestJS. We worked through pull requests, with automated tests running before each merge.
+**Sanitalink** is a medical appointment app built by a team of five. I designed the interface and built the booking system with React, TypeScript and NestJS. We worked through pull requests, with automated tests running before each merge.
 
 ### Systems
 
