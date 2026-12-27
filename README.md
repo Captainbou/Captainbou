@@ -5,7 +5,7 @@
 
 I'm a software engineer studying at **1337 (42 Network)** in Morocco. I build web applications in TypeScript and systems software in C and C++.
 
-**I'm open to software engineering roles and freelance web projects.** [Message me on LinkedIn](https://www.linkedin.com/in/zakariabouchrai/)
+**I'm open to software engineering roles and freelance web projects.** [See my portfolio](https://captainbou.github.io) · [Message me on LinkedIn](https://www.linkedin.com/in/zakariabouchrai/)
 
 ### Web
 
