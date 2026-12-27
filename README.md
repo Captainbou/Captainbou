@@ -1,21 +1,31 @@
-![Zakaria Bouchrai — software development, systems programming and web applications](assets/header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Zakaria Bouchrai, software engineer. From Unix shells to web apps." width="100%">
+</picture>
 
-I study software development at **1337 (42 Network)** in Morocco. I build Unix tools in C and C++ and web applications in TypeScript.
+I'm a software engineer studying at **1337 (42 Network)** in Morocco. I build web applications in TypeScript and systems software in C and C++.
 
-### Selected code
+**I'm open to software engineering roles and freelance web projects.** [Message me on LinkedIn](https://www.linkedin.com/in/zakariabouchrai/)
 
-| Project | What to explore |
-| --- | --- |
-| [Mini_bash](https://github.com/Captainbou/Mini_bash) · C | A Unix shell that launches processes, connects commands through pipes and redirects input and output. |
-| [ft_irc](https://github.com/Captainbou/ft_irc) · C++ | An IRC server that handles concurrent client connections and processes protocol commands. |
-| [Philosophers](https://github.com/Captainbou/Philosophers) · C | A concurrency exercise built around the dining philosophers problem, with core and bonus implementations. |
+### Web
 
-### Medilink
+**Medilink** is a medical appointment app built by a team of five. I designed the interface and built the booking system with React, TypeScript and NestJS. We worked through pull requests, with automated tests running before each merge.
 
-I designed the interface and user experience for a medical appointment app and built its booking system with **React, TypeScript and NestJS**. Our team of five tracked tasks in issues, submitted changes through pull requests and used automated CI tests to check changes before merging.
+### Systems
 
-### Beyond application code
+| Project | What it does |
+| :-- | :-- |
+| [**ft_irc**](https://github.com/Captainbou/ft_irc)<br>C++98 | An IRC server that handles many clients at once, with channels, operator commands and a word game bot. Built by a team of three. |
+| [**inception**](https://github.com/Captainbou/inception)<br>Docker | A WordPress stack in three containers: NGINX with TLS, PHP-FPM and MariaDB, each from its own Dockerfile. |
+| [**Mini_bash**](https://github.com/Captainbou/Mini_bash)<br>C | A Unix shell with pipes, redirections, heredocs, variable expansion and built-in commands. |
+| [**Philosophers**](https://github.com/Captainbou/Philosophers)<br>C | The dining philosophers problem solved twice: with threads and mutexes, then with processes and semaphores. |
 
-With **Born2beroot**, I configured a Linux virtual machine, managed user privileges and set up SSH and firewall rules. I also build browser games with Unity and C#.
+### Games
 
-[LinkedIn](https://www.linkedin.com/in/zakariabouchrai/) · [Play my games on itch.io](https://zakariabouchrai.itch.io/)
+I make browser games with Unity and C#. [Play them on itch.io](https://zakariabouchrai.itch.io/)
+
+### Tools
+
+**Languages** C, C++, TypeScript, C#, Shell<br>
+**Web** React, NestJS<br>
+**Infrastructure** Docker, NGINX, MariaDB, Linux
